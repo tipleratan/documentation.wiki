@@ -27,17 +27,17 @@ In your ASP.NET Web API project, open the ApplicationInsights.config file and co
 
 Now, you need to capture error telemetry in your ASP.NET Web API application. You can do this by implementing exception handling and logging within your code. For example, you can use try-catch blocks to catch exceptions and log them to Application Insights:
 
-
 `try`
 `{`
-    `// Your API code that might throw exceptions`
 `}`
 `catch (Exception ex)`
 `{`
-    `// Log the exception to Application Insights`
     `TelemetryClient telemetry = new TelemetryClient();`
     `telemetry.TrackException(ex);`
 `}`
+
+
+
 
 
 
