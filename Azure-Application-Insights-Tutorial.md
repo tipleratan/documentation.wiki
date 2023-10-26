@@ -62,4 +62,5 @@ This query retrieves error-related telemetry data and sorts it by the timestamp 
 
 Now that you have the error logs, you can analyze and debug the errors by examining the details, messages, and stack traces provided in the logs. This information should help you identify the root cause of the issues in your ASP.NET Web API service.
 
-
+**_Reference :_**
+[Azure Application Insights Tutorial | Amazing telemetry service](https://www.youtube.com/watch?v=A0jAeGf2zUQ)
