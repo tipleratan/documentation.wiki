@@ -38,7 +38,12 @@ Now, you need to capture error telemetry in your ASP.NET Web API application. Yo
 
 
 
+**_Step 4: View Error Logs in Application Insights_**
 
+Once you've instrumented your application and captured error telemetry, you can view the error logs in Application Insights:
+
+* In the Azure Portal, go to your Application Insights resource.
+* In the left-hand menu, select "Logs" under the "Investigate" section.
 
 
 
