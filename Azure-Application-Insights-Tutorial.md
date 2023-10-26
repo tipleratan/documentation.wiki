@@ -46,12 +46,20 @@ Once you've instrumented your application and captured error telemetry, you can 
 * In the left-hand menu, select "Logs" under the "Investigate" section.
 
 
+**_Step 5: Query Error Data_**
+
+You can use the Application Insights Log Analytics query language to filter and query error data. For example, you can run a query like this to retrieve error logs:
 
 
+`traces`
+`| where type == "Exception"`
+`| project timestamp, message, type, innermostMessage, details`_****_
+`| order by timestamp desc`
 
+This query retrieves error-related telemetry data and sorts it by the timestamp in descending order.
 
+**_Step 6: Analyze and Debug Errors_**
 
-
-
+Now that you have the error logs, you can analyze and debug the errors by examining the details, messages, and stack traces provided in the logs. This information should help you identify the root cause of the issues in your ASP.NET Web API service.
 
 
