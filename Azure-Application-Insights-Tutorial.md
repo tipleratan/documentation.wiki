@@ -17,4 +17,6 @@ Install the Application Insights SDK via NuGet Package Manager:
 
 `Copy code`
 `Install-Package Microsoft.ApplicationInsights.Web`
+
+
 In your ASP.NET Web API project, open the ApplicationInsights.config file and configure it with the Instrumentation Key you obtained when you created the Application Insights resource.
