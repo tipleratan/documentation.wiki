@@ -8,3 +8,13 @@ Before you can debug error logs, you need to set up Application Insights in your
 * In the left-hand menu, go to "Monitoring" and then click on "Application Insights."
 * Click "Create" to create a new Application Insights resource.
 * Follow the on-screen instructions to configure your Application Insights resource. Make sure to associate it with your ASP.NET Web API service.
+
+Step 2: Instrument Your ASP.NET Web API Application
+
+To start capturing error logs, you need to instrument your ASP.NET Web API application to send telemetry data to Application Insights. You can do this by adding the Application Insights SDK to your application:
+
+Install the Application Insights SDK via NuGet Package Manager:
+
+`Copy code`
+`Install-Package Microsoft.ApplicationInsights.Web`
+In your ASP.NET Web API project, open the ApplicationInsights.config file and configure it with the Instrumentation Key you obtained when you created the Application Insights resource.
