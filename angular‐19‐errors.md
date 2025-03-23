@@ -32,4 +32,18 @@ NOTE 1 👍  To add route into angular we have to include into app.config.ts fil
 
 ![image](https://github.com/user-attachments/assets/384f1b2a-e701-406e-8030-f931afbaf86c)
 
+Error 4 👍 
+
+![image](https://github.com/user-attachments/assets/d67f0433-4090-4968-b09c-963d2f311f1c)
+
+
+Solution 👍 
+
+![image](https://github.com/user-attachments/assets/94a1c5e1-1200-4bc9-bfed-f2212646e73b)
+
+
+![image](https://github.com/user-attachments/assets/3ad06bc5-d09d-4df3-9bd9-dbbdb7120134)
+
+
+
 
