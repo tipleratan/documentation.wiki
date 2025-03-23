@@ -45,5 +45,17 @@ Solution 👍
 ![image](https://github.com/user-attachments/assets/3ad06bc5-d09d-4df3-9bd9-dbbdb7120134)
 
 
+![image](https://github.com/user-attachments/assets/2e7a1550-5e93-4475-bf33-070e594cfe72)
+
+
+Warning 1 👍 
+
+![image](https://github.com/user-attachments/assets/e2d09789-4659-4763-b9b5-f47e990c9f31)
+
+
+Solution 👍 
+
+
+![image](https://github.com/user-attachments/assets/f7fe9e09-593d-47a5-91f5-0d6669ddbcff)
 
 
