@@ -28,3 +28,8 @@ Solution 👍 Add name attribute into input tag
 
 ![image](https://github.com/user-attachments/assets/105b880d-108e-4049-80fb-37c9ed1eb6c3)
 
+NOTE 1 👍  To add route into angular we have to include into app.config.ts file.
+
+![image](https://github.com/user-attachments/assets/384f1b2a-e701-406e-8030-f931afbaf86c)
+
+
