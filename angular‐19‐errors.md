@@ -20,4 +20,11 @@ json-server --watch db.json
 ![image](https://github.com/user-attachments/assets/2fe2bf29-091d-421f-bece-1e1b3aef87cf)
 
 
+Error 3 👍 
+
+![image](https://github.com/user-attachments/assets/d0d9aaee-f136-48cc-970c-b715d1c70b84)
+
+Solution 👍 Add name attribute into input tag
+
+![image](https://github.com/user-attachments/assets/105b880d-108e-4049-80fb-37c9ed1eb6c3)
 
